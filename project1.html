@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Spine: Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <input type="checkbox" name="sidebar-active" id="sidebar-active">
+    <label for="sidebar-active" class="overlay"></label>
+    <nav id="navbar">
+        <div class="navbar-logo">
+            <label for="sidebar-active" class="material-symbols-outlined close-sb">close</label>
+            <a href="#" id="navbar-logo">
+                <span class="material-symbols-outlined">orthopedics</span>
+                <span class="logo-text">Smart Spine</span>
+            </a>
+        </div>
+        <div class="navbutton">
+            <a href="#" class="navlinks active">
+                <span class="material-symbols-outlined">home</span>
+                <span class="link-text ">Dashboard</span>
+            </a>
+            <a href="#" class="navlinks">
+                <span class="material-symbols-outlined">detection_and_zone</span>
+                <span class="link-text">Detection</span>
+            </a>
+            <a href="#" class="navlinks">
+                <span class="material-symbols-outlined">lightbulb_2</span>
+                <span class="link-text">Posture Tips</span>
+            </a>
+            <a href="#" class="navlinks">
+                <span class="material-symbols-outlined">assessment</span>
+                <span class="link-text">Reports</span>
+            </a>
+            <a href="#" class="navlinks">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="link-text">Settings</span>
+            </a>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="nav">
+            <label for="sidebar-active" class="material-symbols-outlined open-sb">menu</label>
+            <h1 class="heading1">Dashboard</h1>
+            <span class="material-symbols-outlined icondrop">keyboard_arrow_down</span>
+            <span class="material-symbols-outlined iconav">account_circle</span>
+        </div>
+
+        <div class="cards">
+            <div class="leftcolumn">
+
+                <div class="posturestat">
+
+                    <div class="heading">
+                        <h2 class="style">Current Posture</h2>
+                    </div>
+
+                    <div class="content-box1">
+                        <span class="material-symbols-outlined icon">
+                            check
+                        </span>
+
+                        <h2 id="box1">Correct
+                            <p class="box1content"> Correct posture for 12min</p>
+                        </h2>
+                    </div>
+                    <button class="butt"> View Live Feed</button>
+
+                </div>
+
+                <div class="summary">
+
+                    <div class="heading2">Today's Summary</div>
+
+                    <div class="box2">
+
+
+                        <div class="correct">
+
+                            <p class="content-box2">5h 20m</p>
+                            <p class="small-text">Time in correct posture</p>
+
+                        </div>
+
+                        <div class="incorrect">
+
+                            <p class="content-box2">1h 10m</p>
+                            <p class="small-text">Time in incorrect</p>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="summary">
+
+                    <div class="heading2">Recommendation</div>
+
+                    <div class="text-box3">You spend most time leaning forward. Try adjusting chair height.</div>
+
+                </div>
+
+            </div>
+
+            <div class="rightcolumn">
+
+                <div class="alerts">
+
+                    <div class="heading2">Alerts</div>
+
+                    <div class="box4-1">
+
+                        <div class="box-content4">
+                            <p>Slouching, at 11:09AM</p>
+                            <span class="material-symbols-outlined">arrow_forward_ios</span>
+                        </div>
+                        <p class="small-text">Try a back Stretch</p>
+
+                    </div>
+
+                    <div class="box4-2">
+
+                        <div class="box-content4">
+                            <p>Leaning forward at 2:15PM</p>
+                            <span class="material-symbols-outlined">arrow_forward_ios</span>
+                        </div>
+                        <p class="small-text">Adjust screen height</p>
+
+                    </div>
+
+                </div>
+
+                <div class="Analysis">
+
+                    <div class="heading2">Posture Breakdown</div>
+
+                    <div class="chart">
+
+                        <div class="pieexternal">
+
+
+                            <div class="pie">
+
+                            </div>
+
+                        </div>
+                        <div class="text">
+
+                            <p class="legend1">Good Posture</p>
+                            <p class="legend2">Bad Posture</p>
+
+                        </div>
+                    </div>
+
+                    <div class="bottom">
+
+                        <p style="color: rgb(0, 64, 109);">Neck Rotation (30sec)</p>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
